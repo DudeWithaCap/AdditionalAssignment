@@ -7,7 +7,7 @@ Student name: Adilet Kabiyev
 Student group: SE-2433
 
 
-Knuth-Morris-Pratt (KMP) algorithm is an efficient string searching algorithm used to find pattern string within a text string. It achieves linear time complexity.
+Knuth-Morris-Pratt (KMP) algorithm is an efficient string searching algorithm used to find pattern string within a text string. It achieves almost linear time complexity.
 
 
 Algorithm consists of two parts: LPS construction and searching for pattern.
@@ -20,8 +20,11 @@ Searching – compares letters in pattern with text. Searching will continue eve
 
 
 KMP algorithm time complexity
+
 O(n) for searching. n = length of text
+
 O(m) for LPS. m = length of pattern
+
 Overall O(n+m), which almost achieves linear time complexity
 
  
