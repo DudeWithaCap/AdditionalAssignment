@@ -83,8 +83,8 @@ public class KMP {
 
     public static void main(String[] args) {
 
-        String txt = "This is a test to find the word test";
-        String pat = "test";
+        String txt = "DAA SDP WEB OS OS DAA SDP WEB";
+        String pat = "DAA";
 
         runWithMetrics(txt, pat);
     }
